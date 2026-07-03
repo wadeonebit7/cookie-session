@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: rgb(216, 216, 216);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+.contenedor{
+    width: 100%;
+    padding-top: 40px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.formulario-publicacion{
+    width: 350px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.formulario-forma{
+    width: 100%;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.btn-enviar{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: rgb(50, 120, 255);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover{
+    background: rgb(30, 90, 220);
+}
+
+.mensaje-agradecimiento{
+    text-align: center;
+    padding: 30px;
+}
+
+.tamanio{
+    padding: 30px;
+}
+
+.btn-regresar{
+    font-size: 18px;
+    padding: 10px;
+    border: none;
+    background: rgb(50, 120, 255);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}

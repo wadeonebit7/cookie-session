@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/styles.css">
+        <title>WELCOME</title>
+        
+    </head>
+    <body>
+        <main class="contenedor">
+            <h1>Bienvenido <%= user %> al Formulario</h1>
+            <form class="formulario-publicacion" action="/guardar" method="POST">
+                <div class="formulario-forma">
+
+                    <label for="correo">Correo electronico: </label>
+                    <input type="email" id="correo" name="correo" placeholder="tu@email.com" required>
+                    
+
+                    <label for="titulo">Titulo: </label>
+                    <input type="text" id="titulo" name="titulo" placeholder="¿De qué trata?">
+                    
+
+                    <label for="contenido">Contenido: </label>
+                    <textarea id="contenido" name="contenido" rows="5" placeholder="Escribe tu mensaje aqui..." required></textarea>
+
+                    
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                    <script>
+                        
+                    </script>
+                </div>
+            </form>
+        </main>
+    </body>
+</html>

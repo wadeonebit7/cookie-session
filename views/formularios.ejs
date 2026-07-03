@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="css/styles.css">
+        <title>Ver Formularios</title>
+    </head>
+    <body>
+        <main class="contenedor">
+            <h1>Mensajes Recibidos</h1>
+            <div class="mensajes-recibidos">
+                <% if (formularios.length === 0) { %>
+                    <p>No hay mensajes recibidos.</p>
+                <% } else { %>
+                    <% formularios.forEach(formulario => { %>
+                        <div class="mensaje">
+                            <h2><%= formulario.titulo %></h2>
+                            <p><strong>De:</strong> <%= formulario.username %> (<%= formulario.correo %>)</p>
+                            <p><%= formulario.contenido %></p>
+                        </div>
+                    <% }) %>
+                <% } %>
+            </div>
+        </main>
+</html>
